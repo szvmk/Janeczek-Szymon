@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Piłkarski portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>⚽ Portal o piłkarzach</h1>
+<button id="przyciskmotyw">🌙  /  ☀️</button>
+</header>
+<section class="sectionlogin">
+<p>Podaj login:</p><input type="text" id="wpiszlogin">
+<button id="przycisklogin">Zaloguj się</button>
+<p id="wiadomosc"></p>
+</section>
+<section class="sectionszukaj">
+<p>🔍 Szukaj piłkarza...</p><input type="text" id="szukaj">
+<button id="przycisksortuj">Sortuj A-Z</button>
+<p id="liczbawynikow"></p>
+</section>
+<section>
+<h2>Hasło dnia</h2>
+<p id="haslo"></p>
+</section>
+
+<section>
+<h2>Lista piłkarzy 📝</h2>
+<div id="miejsceKart" class="karty"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
